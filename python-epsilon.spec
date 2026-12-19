@@ -4,10 +4,10 @@ Summary:	A small utility package
 
 Name:		python-%{module}
 Version:	0.8.0
-Release:	5
+Release:	6
 Group:		Development/Python 
 License:	MIT
-Url:		https://www.divmod.org/trac/wiki/DivmodEpsilon
+Url:		https://github.com/twisted/epsilon
 Source0:	https://pypi.python.org/packages/source/e/epsilon/epsilon-%{version}.tar.gz
 BuildArch:	noarch
 BuildRequires:	pkgconfig(python3)
